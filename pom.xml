@@ -11,7 +11,7 @@
 
     <name>Ever Gauzy SDK</name>
     <description>Java SDK for the Ever Gauzy API</description>
-    <url>https://github.com/ever-co/ever-gauzy-sdk-java</url>
+    <url>https://github.com/ever-co/gauzy-sdk-java</url>
 
     <licenses>
         <license>
@@ -30,9 +30,9 @@
     </developers>
 
     <scm>
-        <connection>scm:git:git://github.com/ever-co/ever-gauzy-sdk-java.git</connection>
-        <developerConnection>scm:git:ssh://github.com:ever-co/ever-gauzy-sdk-java.git</developerConnection>
-        <url>https://github.com/ever-co/ever-gauzy-sdk-java</url>
+        <connection>scm:git:git://github.com/ever-co/gauzy-sdk-java.git</connection>
+        <developerConnection>scm:git:ssh://github.com:ever-co/gauzy-sdk-java.git</developerConnection>
+        <url>https://github.com/ever-co/gauzy-sdk-java</url>
     </scm>
 
     <properties>
